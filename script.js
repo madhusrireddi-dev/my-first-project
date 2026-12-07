@@ -5,4 +5,7 @@ document.addEventListener("DOMContentLoaded", function () {
     message.textContent = "JavaScript is connected successfully!";
 
     document.body.appendChild(message);
+    function showMessage() {
+    alert("Welcome to my website!");
+    }
 });
