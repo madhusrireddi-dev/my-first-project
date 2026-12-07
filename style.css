@@ -10,7 +10,8 @@ body {
     background: #f0f4ff;
     color: #222;
     line-height: 1.6;
-    background-color: lightblue;
+    background: light-blue !important;
+    
     
 }
 
