@@ -7,6 +7,6 @@ document.addEventListener("DOMContentLoaded", function () {
     document.body.appendChild(message);
     
 });
-function showMessage() {
+document.getElementById("welcomeButton").addEventListener("click", function() {
     alert("Welcome to my website!");
-}
+});
